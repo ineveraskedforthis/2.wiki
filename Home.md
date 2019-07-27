@@ -1,3 +1,4 @@
+![](https://cdn.discordapp.com/attachments/326095963124924416/604483122729451521/FFF_Saenai_Heroine_no_Sodatekata_-_05_BD1080p-FLAC910EBB89.mkv_snapshot_19.09_2018.08.05_11.59.25.jpg)
 # roadmap
 ## stage 0
 * basic login(-) and registration(+)
