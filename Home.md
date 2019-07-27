@@ -1,7 +1,7 @@
 # roadmap
 ## stage 0
-* basic login and registration
-* rewrite market from 1 to this project
+* basic login(-) and registration(+)
+* rewrite market from 1 to this project(+)
 * connect market to frontend
 * do not clear db each time, load from old data if version didn't change
 * rewrite agent system from 1 to this project and populate starting cell
