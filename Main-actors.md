@@ -11,7 +11,7 @@ pop in this game represents one-race group of population working on same enterpr
 * generates pop growth for unemployed pop of same race of same cell
 
 # Enterprise
-## what is a enterprise
+## what is an enterprise
 todo
 
 # Character
