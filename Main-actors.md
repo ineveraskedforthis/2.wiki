@@ -1,3 +1,4 @@
+![](https://cdn.discordapp.com/attachments/326095963124924416/605448933430263808/Serial_Experiments_Lain_02_BDRip_720p_Hi10p_AnimeCeh.mkv_snapshot_12.28_2016.03.11_21.35.49.jpg)
 # Pops
 ## what is a pop
 pop in this game represents one-race group of population working on same enterprise
