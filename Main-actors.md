@@ -14,7 +14,7 @@ pop in this game represents one-race group of population working on same enterpr
 ## what is an enterprise
 one can imagine enterprise as some kind of facility engaged in processing one set of goods or services to another, basically it's just the means of production
 ## what enterprises are doing
-* produce one set of goods to another
+* produce one set of goods from another
 * create job opportunities
 * consume maintaince goods
 * buy input goods and sell output
@@ -22,4 +22,7 @@ one can imagine enterprise as some kind of facility engaged in processing one se
 
 # Character
 ## who is a character
-todo
+represents notable element of population
+## what character is doing
+* follows player's commands or ai orders
+* consumes food, cloths... i think i have seen phrase like this one before
