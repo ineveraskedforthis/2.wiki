@@ -12,7 +12,13 @@ pop in this game represents one-race group of population working on same enterpr
 
 # Enterprise
 ## what is an enterprise
-todo
+one can imagine enterprise as some kind of facility engaged in processing one set of goods or services to another, basically it's just the means of production
+## what enterprises are doing
+* produce one set of goods to another
+* create job opportunities
+* consume maintaince goods
+* buy input goods and sell output
+* transfer some money around, all money circulation stuff is a topic for another page
 
 # Character
 ## who is a character
