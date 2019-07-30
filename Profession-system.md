@@ -2,15 +2,15 @@
 # how do it work? (will work (maybe (maybe)))
 professions are stored as a graph. edge a -> b represents ability to change profession from a to b and have additional parameter representing how hard to switch from a to b. each profession has it's capacity (maximum possible sum of sizes of agents that have this profession). capacity provided by enterprises and represents job opportunities for agents. there are two sets of rules: rules for pops and rules for character.
 ## basics (note not finished (note: rewrite to tex))
-a bunch of 
-P - pops and characters
-let G = (V,E,c:E->V×V×[0;1])
-f:V->2^P injective 
-d:P->
-D:P->ℕ
-D:x->sigma(for e in E, c(e) = (u, v, y), x in f(u))(d(x, e))
-S:V->ℕ
-S:x->sigma(for i in P)(D(i))
+a bu
+P - pops and characters\
+let G = (V,E,c:E->V×V×[0;1])\
+f:V->2^P injective \
+d:P->\
+D:P->ℕ\
+D:x->sigma(for e in E, c(e) = (u, v, y), x in f(u))(d(x, e))\
+S:V->ℕ\
+S:x->sigma(for i in P)(D(i))\
 ## rules for characters
 let S = sigma(for i in 
 ## rules for pops
