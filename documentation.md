@@ -13,3 +13,24 @@
 |consumers|id, cell_id, name, savings, stash, data|  
 |pops|id, cell_id, name, savings, stash, data, race_tag, ai_tag|  
 |enterprises|id, cell_id, name, savings, stash, data, ai_tag|  
+
+# Classes
+## State
+## StateMachine
+## Savings
+## Stash
+## MarketOrder
+## Market
+## Cell
+## Map
+## World
+## Battle
+## Agent
+## Consumer
+## Pop
+## Profession
+## ProfessionGraph
+## Enterprise
+## Character
+## Equip
+## User
