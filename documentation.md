@@ -22,7 +22,7 @@
 ## MarketOrder
 ## Market
 |tag|method|description|
-|---|---|
+|---|---|---|
 |_async_| init(pool, world, cell_id, owner)|...|
 |_async_| update(pool)||
 |_async_| set_taxes(pool, tag, x)||
