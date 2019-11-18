@@ -1,5 +1,7 @@
 # database tables
 
+|table|columns|
+|---|---|
 |accounts|login, password_hash, id, char_id|         
 |chars|name, hp, max_hp, exp, level, id, is_player, cell_id, user_id, savings, stash, in_battle|       
 |last_id|id_type, last_id|  
