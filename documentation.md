@@ -3,7 +3,7 @@
 |table|columns|
 |---|---|
 |accounts|login, password_hash, id, char_id|         
-|chars|name, hp, max_hp, exp, level, id, is_player, cell_id, user_id, savings, stash, in_battle|       
+|chars|id, user_id, cell_id, name, hp, max_hp, savings, stash, data|       
 |last_id|id_type, last_id|  
 |battles|id, ids, teams, positions|  
 |cells|id, x, y, name, market_id, owner_id, pop_id|  
