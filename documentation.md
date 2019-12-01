@@ -62,5 +62,17 @@
 ## ProfessionGraph
 ## Enterprise
 ## Character
+### stats
+|tag|description|
+|---|---|
+|musculature|increase attack damage, speed|
+|breathing|provide ability to engage in longer fights |
+|coordination|increase your ability to do acrobatic stuff, become better with various martial arts and weapons|
+|vis|vision|
+|int|intelligence - ability to learn more complex things|
+|tac|tactics - more tactic slots|
+|mem|memory - ability to learn new things|
+|pow|power - power of your magic|
+|tou|toughness - dealing with stress|
 ## Equip
 ## User
