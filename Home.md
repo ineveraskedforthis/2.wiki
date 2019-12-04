@@ -7,10 +7,10 @@
 * (-)do not clear db each time, load from old data if version didn't change
 * (+-)rewrite agent system from 1 to this project and populate starting cell
 * (-)implement different jobs for players
-* (-)add levels, skillpoints and skills to spend them on
+* (+-)add levels, skillpoints and skills to spend them on
 * (-)create base for randomly generated equipment
 * (-)enhance battle system, tie it to character skills and stats
-  * (-)complex damage that consists of different elements
+  * (+-)complex damage that consists of different elements
   * (-)critical damage
   * (-)dodge, armour and resistances
 * (-)create basic map and ability to travel from tile to tile
