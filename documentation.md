@@ -74,5 +74,32 @@
 |mem|memory - ability to learn new things|
 |pow|power - power of your magic|
 |tou|toughness - dealing with stress|
+
+### tactic slot structure
+`
+{
+  trigger: 
+  {
+    target: 'me'
+    tag: 'hp',
+    sign: '>',
+    value: '0'
+  },
+  action:
+  {
+    target: 'me',
+    action: 'kill'
+  }
+}
+`
+#### possible values
+|what|what|
+|---|---|
+|target|me, enemy|
+|tag|hp, blood, rage|
+|sign|> >= < <= ==|
+|value|integer numbers|
+|action|attack|
+
 ## Equip
 ## User
