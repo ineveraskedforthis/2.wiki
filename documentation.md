@@ -55,6 +55,29 @@
 ## Map
 ## World
 ## Battle
+### attributes
+|attribute|description|
+|---|---|
+|id|id|
+|range|starting distance between enemies|
+|world|to get access to world methods|
+|ids|ids of participants|
+|positions|positions of participants|
+|stash|final reward for a winner|
+|savings|final money reward for a winner|
+### methods
+|tag|method|description|
+|---|---|---|
+|_async_|update(pool)||
+|_async_|action(pool, actor_index, action)|make decided move|
+||is_over()|check if battle is over|
+|_async_|collect_loot(pool)|collect loot from dead characters to distribute it later|
+||reward()|calculate total exp reward|
+|_async_|reward_team(pool, team, exp)||
+|_async_|load_to_db(pool)||
+|_async_|save_to_db(pool)||
+|_async_|delete_from_db(pool)||
+|_async_|transfer(pool, target, tag, x)|stash manipulation|
 ## Agent
 ## Consumer
 ## Pop
