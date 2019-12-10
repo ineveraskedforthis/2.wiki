@@ -95,7 +95,7 @@
 #### possible values
 |what|what|
 |---|---|
-|target|me, enemy|
+|target|me, closest_enemy|
 |tag|hp, blood, rage|
 |sign|> >= < <= ==|
 |value|integer numbers|
