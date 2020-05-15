@@ -1,20 +1,27 @@
 ![](https://cdn.discordapp.com/attachments/326095963124924416/604483122729451521/FFF_Saenai_Heroine_no_Sodatekata_-_05_BD1080p-FLAC910EBB89.mkv_snapshot_19.09_2018.08.05_11.59.25.jpg)
 # roadmap
-## stage 0 (You) are here
+## stage 0.0 (done)
 * (+)basic login and registration
 * (+)rewrite market from 1 to this project
 * (+)connect market to frontend
+* (+)basic framework for battles
+
+## stage 0.1 (You) are here
 * (-)do not clear db each time, load from old data if version didn't change
 * (+-)rewrite agent system from 1 to this project and populate starting cell
-* (-)implement different jobs for players
 * (+-)add levels, skillpoints and skills to spend them on
 * (-)create base for randomly generated equipment
 * (-)enhance battle system, tie it to character skills and stats
   * (+-)complex damage that consists of different elements
   * (-)critical damage
   * (-)dodge, armour and resistances
+* (almost done) gather all stuff in pretty user interface
+
+## stage 0.2
+* (-)implement different jobs for players
 * (-)create basic map and ability to travel from tile to tile
 * (-)populate map with different pops (animals, pepegas, pepes, apu apustajas and gondolas) and give ability to hunt on them
+
 ## stage 1
 * advanced character creation
 * add local governments
