@@ -13,3 +13,5 @@
 |consumers|id, cell_id, name, savings, stash, data|  
 |pops|id, cell_id, name, savings, stash, data, race_tag, ai_tag|  
 |enterprises|id, cell_id, name, savings, stash, data, ai_tag|  
+
+тест
