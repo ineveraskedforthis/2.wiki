@@ -1,0 +1,15 @@
+# database tables
+
+|table|columns|
+|---|---|
+|accounts|login, password_hash, id, char_id|         
+|chars|id, user_id, cell_id, name, hp, max_hp, savings, stash, equip, data|       
+|last_id|id_type, last_id|  
+|battles|id, ids, teams, positions|  
+|cells|id, x, y, name, market_id, owner_id, pop_id|  
+|markets|id, data|  
+|market_orders|id, typ, tag, owner_id, amount, price, market_id|  
+|agents|id, cell_id, name, savings, stash|  
+|consumers|id, cell_id, name, savings, stash, data|  
+|pops|id, cell_id, name, savings, stash, data, race_tag, ai_tag|  
+|enterprises|id, cell_id, name, savings, stash, data, ai_tag|  
