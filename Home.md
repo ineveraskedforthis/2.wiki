@@ -7,7 +7,7 @@
 * (+)basic framework for battles
 
 ## stage 0.1 (You) are here
-* (-)do not clear db each time, load from old data if version didn't change
+* (+)do not clear db each time, load from old data if version didn't change
 * (+-)rewrite agent system from 1 to this project and populate starting cell
 * (+-)add levels, skillpoints and skills to spend them on
 * (-)create base for randomly generated equipment
@@ -15,7 +15,8 @@
   * (+-)complex damage that consists of different elements
   * (-)critical damage
   * (-)dodge, armour and resistances
-* (almost done) gather all stuff in pretty user interface
+* (+) gather all stuff in pretty user interface
+* basic animations
 
 ## stage 0.2
 * (-)implement different jobs for players
