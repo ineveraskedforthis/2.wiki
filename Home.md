@@ -8,20 +8,21 @@
 
 ## stage 0.1 (You) are here
 * (+)do not clear db each time, load from old data if version didn't change
-* (+-)rewrite agent system from 1 to this project and populate starting cell
+* (+-)rewrite agent system from 1 to this project and populate starting cell except enterprises
 * (+-)add levels, skillpoints and skills to spend them on
-* (-)create base for randomly generated equipment
-* (-)enhance battle system, tie it to character skills and stats
-  * (+-)complex damage that consists of different elements
-  * (-)critical damage
-  * (-)dodge, armour and resistances
+* (+)create base for randomly generated equipment
+* (+-)enhance battle system, tie it to character skills and stats
+  * (+)complex damage that consists of different elements
+  * (+)critical damage
+  * (+-)dodge, armour and resistances
 * (+) gather all stuff in pretty user interface
-* (-+) basic animations
+* (+) basic animations
 
 ## stage 0.2
 * (-)implement different jobs for players
 * (-)create basic map and ability to travel from tile to tile
 * (-)populate map with different pops (animals, pepegas, pepes, apu apustajas and gondolas) and give ability to hunt on them
+* (-)enterprises
 
 ## stage 1
 * advanced character creation
