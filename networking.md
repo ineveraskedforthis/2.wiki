@@ -11,6 +11,33 @@ data of socket message:
 ## 'users-online'
 
 ## 'market-data'
+Example:
+```
+{
+  0: {
+    amount: 1,
+    id: 1626,
+    market_id: 1626,
+    owner_id: 1,
+    owner_name: "123",
+    owner_tag: "chara",  - type of owner
+    price: 100,
+    tag: "food",
+    typ: "SELL"
+  },
+  1: {
+    amount: 976,
+    id: 22759,
+    market_id: 1,
+    owner_id: 1,
+    owner_name: "random dudes",
+    owner_tag: "pop",
+    price: 100,
+    tag: "meat",
+    typ: "BUY"
+  }
+}
+```
 
 ## 'char-info'
 
