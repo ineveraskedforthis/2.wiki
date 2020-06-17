@@ -12,7 +12,7 @@ data of socket message:
 
 ## 'market-data'
 Example:
-```
+```js
 {
   0: {
     amount: 1,
@@ -20,7 +20,7 @@ Example:
     market_id: 1626,
     owner_id: 1,
     owner_name: "123",
-    owner_tag: "chara",  - type of owner
+    owner_tag: "chara",  //type of owner
     price: 100,
     tag: "food",
     typ: "SELL"
@@ -62,3 +62,22 @@ Example:
 ## 'battle-update'
 
 ## 'battle-has-ended'
+
+# messages to server
+## 'buy'
+```js
+{
+  tag: tag,  // what do you want to buy
+  amount: amount, // how much do you want to buy
+  money: money, // how much are you ready to spend?
+  max_price: max_price // how much are you ready to spend on 1 item?
+}
+```
+## 'sell'
+```js
+{
+  tag: tag,  // what do you want to sell
+  amount: amount, // how much do you want to sell
+  price: max_price // how much do you want for 1 item?
+}
+```
