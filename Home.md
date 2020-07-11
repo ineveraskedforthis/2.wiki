@@ -6,9 +6,8 @@
 * (+)connect market to frontend
 * (+)basic framework for battles
 
-## stage 0.1 (You) are here
+## stage 0.1 (Done)
 * (+)do not clear db each time, load from old data if version didn't change
-* (+-)rewrite agent system from 1 to this project and populate starting cell except enterprises
 * (+)add levels, skillpoints and skills to spend them on
 * (+)create base for randomly generated equipment
 * (+)enhance battle system, tie it to character skills and stats
@@ -17,13 +16,14 @@
   * (+)dodge, armour and resistances
 * (+) gather all stuff in pretty user interface
 * (+) basic animations
-* (+-) auction backend 
+* (+) auction backend 
 
-## stage 0.2 (content enhancement)
+## stage 0.2 (You) are here (content enhancement)
 * (-) implement different jobs for players
 * (+-) create basic map and ability to travel from tile to tile
 * (-) more items and enemies
 * (-) finish auction
+* (+-) rewrite agent system from 1 to this project and populate starting cell except enterprises
 
 ## stage 0.something
 * (-)enterprises
