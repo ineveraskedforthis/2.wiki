@@ -14,4 +14,6 @@
 |pops|id, cell_id, name, savings, stash, data, race_tag, ai_tag|  
 |enterprises|id, cell_id, name, savings, stash, data, ai_tag|  
 |worlds|x, y| 
+|items_orders | id int serial primary key, owner_id int, price int, market_id int|
+|items_markets |id int serial primary key, data jsonb|
 тест
