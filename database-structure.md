@@ -15,5 +15,5 @@
 |enterprises|id, cell_id, name, savings, stash, data, ai_tag|  
 |worlds|x, y| 
 |items_orders | id int serial primary key, item jsonb, owner_id int, price int, market_id int|
-|items_markets |id int serial primary key, data jsonb|
+|items_markets |id int serial primary key, orders int[]|
 тест
