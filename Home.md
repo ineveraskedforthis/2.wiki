@@ -19,10 +19,12 @@
 * (+) basic animations
 * (+-) auction backend 
 
-## stage 0.2
+## stage 0.2 (content enhancement)
 * (-)implement different jobs for players
-* (-)create basic map and ability to travel from tile to tile
-* (-)populate map with different pops (animals, pepegas, pepes, apu apustajas and gondolas) and give ability to hunt on them
+* (+-)create basic map and ability to travel from tile to tile
+* (-)more items and enemies
+
+## stage 0.something
 * (-)enterprises
 
 ## stage 1
