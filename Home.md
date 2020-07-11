@@ -20,9 +20,10 @@
 * (+-) auction backend 
 
 ## stage 0.2 (content enhancement)
-* (-)implement different jobs for players
-* (+-)create basic map and ability to travel from tile to tile
-* (-)more items and enemies
+* (-) implement different jobs for players
+* (+-) create basic map and ability to travel from tile to tile
+* (-) more items and enemies
+* (-) finish auction
 
 ## stage 0.something
 * (-)enterprises
