@@ -17,6 +17,7 @@
   * (+)dodge, armour and resistances
 * (+) gather all stuff in pretty user interface
 * (+) basic animations
+* (+-) auction backend 
 
 ## stage 0.2
 * (-)implement different jobs for players
