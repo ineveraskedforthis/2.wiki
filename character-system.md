@@ -9,13 +9,14 @@
 * toughness : innate ability to resist stress
 
 ### other stats
-*         crit_chance
-*         attack_crit_add
-*         spell_crit_add
-*         accuracy
-*         crit_mult
-*         evasion
-*         block
-*         blood_burden 
-*         rage_burden
-*         regeneration
+* crit_chance
+* attack_crit_add
+* spell_crit_add
+* accuracy
+* crit_mult
+* evasion
+* block
+* blood_burden 
+* rage_burden
+* regeneration
+* stress_battle_generation
