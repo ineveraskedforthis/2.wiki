@@ -5,8 +5,11 @@ Home
 About code
 * [Networking](https://github.com/ineveraskedforthis/2/wiki/networking)
 * [Database](https://github.com/ineveraskedforthis/2/wiki/database-structure)
-* 
+* [Classes' documentation](https://github.com/ineveraskedforthis/2/wiki/documentation)
 
+Abstract concepts
+* [Main agents in the game](https://github.com/ineveraskedforthis/2/wiki/Main-actors)
+* [Characters](https://github.com/ineveraskedforthis/2/wiki/character-system)
 
 Stories
 * [Introduction](https://github.com/ineveraskedforthis/2/wiki/Introduction)
