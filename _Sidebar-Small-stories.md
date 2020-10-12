@@ -11,8 +11,8 @@ Abstract concepts
 * [Main agents in the game](https://github.com/ineveraskedforthis/2/wiki/Main-actors)
 * [Characters](https://github.com/ineveraskedforthis/2/wiki/character-system)
 
-Stories
-* [World building](https://github.com/ineveraskedforthis/2/wiki/world_building-(russian)) (russian)
+Stories (russian)
+* [World building](https://github.com/ineveraskedforthis/2/wiki/world_building-(russian))
 * [Introduction](https://github.com/ineveraskedforthis/2/wiki/Introduction)
 * 2
 * 3
