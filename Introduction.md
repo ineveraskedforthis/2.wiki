@@ -1,0 +1,1 @@
+![chapter_1_0_image](https://media.discordapp.net/attachments/765256254691475476/765256294172065802/chapter1_0.png?width=1443&height=676)
