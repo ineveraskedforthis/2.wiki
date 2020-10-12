@@ -19,11 +19,11 @@
 * (+) auction backend 
 
 ## stage 0.2 (You) are here (content enhancement)
-* (-) implement different jobs for players
-* (+-) create basic map and ability to travel from tile to tile
+* (+) implement different jobs for players
+* (+) create basic map and ability to travel from tile to tile
 * (-) more items and enemies
-* (-) finish auction
-* (+-) rewrite agent system from 1 to this project and populate starting cell except enterprises
+* (+) finish auction
+* (+) rewrite agent system from 1 to this project and populate starting cell except enterprises
 
 ## stage 0.something
 * (-)enterprises
