@@ -12,6 +12,7 @@ Abstract concepts
 * [Characters](https://github.com/ineveraskedforthis/2/wiki/character-system)
 
 Stories
+* [World building](https://github.com/ineveraskedforthis/2/wiki/world_building-(russian)) (russian)
 * [Introduction](https://github.com/ineveraskedforthis/2/wiki/Introduction)
 * 2
 * 3
