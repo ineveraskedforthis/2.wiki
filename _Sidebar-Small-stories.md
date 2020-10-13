@@ -16,4 +16,4 @@ Stories (russian)
 * [Introduction](https://github.com/ineveraskedforthis/2/wiki/Introduction)
 * 2
 * 3
-* [Notes of adventures](https://github.com/ineveraskedforthis/2/wiki/Notes-of-adventures-(1))
+* [Notes of adventurers](https://github.com/ineveraskedforthis/2/wiki/Notes-of-adventures-(1))
