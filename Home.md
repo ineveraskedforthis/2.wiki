@@ -25,6 +25,11 @@
 * (+) finish auction
 * (+) rewrite agent system from 1 to this project and populate starting cell except enterprises
 
+## stage 0.3 Time to travel update
+* (-) isolate entity management from World supersclass
+* (-) add more granularity to map, fog of war, costs to travelling 
+* (-) add base for local factions system 
+
 ## stage 0.something
 * (-)enterprises
 
