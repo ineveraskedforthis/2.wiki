@@ -21,9 +21,10 @@
 ## stage 0.2 (You) are here (content enhancement)
 * (+) implement different jobs for players
 * (+) create basic map and ability to travel from tile to tile
-* (-) more items and enemies
+* (+) more items and enemies
 * (+) finish auction
 * (+) rewrite agent system from 1 to this project and populate starting cell except enterprises
+* (+-) some UX improvements (tooltips, alerts, pretty status container)
 
 ## stage 0.3 Time to travel update
 * (-) isolate entity management from World supersclass
