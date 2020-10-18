@@ -30,6 +30,7 @@
 * (-) isolate entity management from World supersclass
 * (-) add more granularity to map, fog of war, costs to travelling 
 * (-) add base for local factions system 
+* (-) rework stress mechanic to more interesting one
 
 ## stage 0.something
 * (-)enterprises
