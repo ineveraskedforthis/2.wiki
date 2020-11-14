@@ -27,7 +27,8 @@
 * (+) some UX improvements (tooltips, alerts, pretty status container)
 
 ## stage 0.3 Time to travel update (You) are here
-* (-) isolate entity management from World supersclass
+* (+) isolate entity management from World supersclass
+* (+) battle rework
 * (-) add more granularity to map, fog of war, costs to travelling 
 * (-) add base for local factions system 
 * (-) rework stress mechanic to more interesting one
