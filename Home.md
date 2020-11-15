@@ -29,7 +29,7 @@
 ## stage 0.3 Time to travel update (You) are here
 * (+) isolate entity management from World supersclass
 * (+) battle rework
-* [] gradual introducing of mechanics
+* (-) gradual introducing of mechanics
 * (-) add more granularity to map, fog of war, costs to travelling 
 * (-) add base for local factions system 
 * (-) rework stress mechanic to more interesting one
