@@ -1,17 +1,26 @@
 **SUPER ABSTRACT**   
 
-COOL RPG BIG WORLD TRADING FACTIONS WHATEVER     
+(almost nothing is implemented)
+
+tldr RPG BIG WORLD TRADING FACTIONS COOP WHATEVER     
+
+Open world, role playing game with agent based simulation, taking action on a small colonial island with weird creatures.  
+Player could try to achieve various goals like becoming min-maxed rat-slaying killing machine, wealthy colonial trader, craftsmen guild master, famous hunter or just look how the island is burning because of his successful attempt to exploit and break simulation loop.
+Main (planned) features:  
+
+1. Simulation agents: non player agents are engaging in various activities along the player: guards keep order in a colony, merchants buy low in one place and sell high, adventurers are immigrating to colony, seek glory and die and etc. Player will act on equal parts with them.    
+
+2. Turn-based battles against both weak and completely unfair enemies. Use your hard learned skills to fight your way through or try to flee away  
+
+3. Various trade options: trading in bulk on markets, betting on magical items on an auction. Setting up enterprises that produce and sell stuff for you while you are away is also planned. An ability to work on these enterprises.  
+
+4. A lot of perks and character traits that could form synergies with each other and make some of your weaknesses into a strength, or overall increase your powers if you want to take a safe route.  
+
+5. Hand crafted unique creatures like graci or elodinos are inhabiting the island. And they will be not amused by your attempts to feed your power with their souls  
+
+6. Multiplayer: set up a server locally or online and play with others. Not guaranteed to work with big amount of players.  
 
 WHAT DO I WANT:      
-
-
-
-
-
-
-
-
-
 
 
 ## 1)CHARACTER DEVELOPMENT SYSTEM
