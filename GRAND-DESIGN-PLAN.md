@@ -32,6 +32,9 @@ characters would be the base of a game
 **skills practice**
 **perks**
 
+
+**quests** quests given by this character
+
 **explored areas** - areas without fog of war
 
 **flags** in_battle, is_player, is_dead, etc (should compress during networking stage)
@@ -44,6 +47,7 @@ search for an enemy
 use local area action  
 learn skill from local teacher  
 use learned skill action  
+start quest  
 
 ### actions in battle:  
 use skill  
