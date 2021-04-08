@@ -6,7 +6,7 @@ tldr RPG BIG WORLD TRADING FACTIONS COOP WHATEVER
 
 Open world, role playing game with agent based simulation, taking action on a small colonial island with weird creatures.  
 Player could try to achieve various goals like becoming min-maxed rat-slaying killing machine, wealthy colonial trader, craftsmen guild master, famous hunter or just look how the island is burning because of his successful attempt to exploit and break simulation loop.
-Main (planned) features:  
+Main (planned) features written in a very abstract way:  
 
 1. Simulation agents: non player agents are engaging in various activities along the player: guards keep order in a colony, merchants buy low in one place and sell high, adventurers are immigrating to colony, seek glory and die and etc. Player will act on equal parts with them.    
 
@@ -24,8 +24,15 @@ Main (planned) features:
 
 WHAT DO I WANT:      
 
+FEEDBACK LOOPS
+I want my game to have a lot of interconnecting systems: you touch one in one place and result is echoed through others. 
+[?] means that there will be a link to this game concept after writing it down 
+Systems:  
+Trade, economy:  
+**Trade and exchange**[?] are ones of pillars of most societies. Society in my game consists from **characters**[?]: colonists that came to the island with a goal to become richer, powerful and doing their own stuff in attempts to reach their goals. Like for any other society it would be logical for them to engage in trading with each other. Via trading they accumulate wealth, that they are spending on their **needs**. For example: a hunter hunts on rats, brings meat back to colony, sell it on **market**[?], get **money**[?] and spend them on buying processed food in a tavern since it's more efficient to do than preparing meat himself: he lacks needed **experience**[?], **theory**[?] and **skills**[?](perks) to prepare something comparable. As seen from this toy example skills distribution will highly influence economy and vice versa: in a city with too many hunters newcomers would be more likely to learn cooking skills. Trade is happening at **markets**[?] and **market**[?] owners take a bit of **money**[?] in form of **taxes**[?]: it leads to huge profits and these characters are **interested**[?] in more global things like improving **infrastructure**[?], **inviting**[?] foreign traders and colonists while spending their money on it. All this leads to a **development** of a colony (in ideal world). 
 
-## 1)CHARACTER DEVELOPMENT SYSTEM
+
+## 1)CHARACTERS
 characters would be the base of a game     
 
 ### stats:
@@ -78,10 +85,6 @@ faction of mages - enchant weapons, buy food, sell magic stuff
 faction of steppe rats - attack colony, harm infrastructure  
 
 
-
-
-
-
 ## 3) Map  
 ### 3.1) Cells  
 Cells are the smallest part of a map; they represent position of stuff on a map.  
@@ -124,8 +127,6 @@ trade is performed on
 goods market: bulk (food, magic reagents) trade  
 items market: unique items (weapon, armour) auction-like trade  
 character to character exchange: everything  
-
-
 
 
 ## 5)Battle
