@@ -24,12 +24,55 @@ Main (planned) features written in a very abstract way:
 
 WHAT DO I WANT:      
 
-FEEDBACK LOOPS  
+# FEEDBACK LOOPS  
 I want my game to have a lot of interconnecting systems: you touch one in one place and result is echoed through others.  
 [?] means that there will be a link to this game concept after writing it down  
-Systems:   
-Trade, economy:    
-[Trade and exchange](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade) are ones of pillars of most societies. Society in my game consists from [characters](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#1characters): colonists that came to the island with a goal to become richer, powerful and doing their own stuff in attempts to reach their goals. Like for any other society it would be logical for them to engage in trading with each other. Via trading they accumulate wealth, that they are spending on their **needs**. For example: a hunter hunts on rats, brings meat back to colony, sell it on [market](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade), get **money**[?] and spend them on buying processed food in a tavern since it's more efficient to do than preparing meat himself: he lacks needed **experience**[?], **theory**[?] and **skills**[?] to prepare something comparable. As seen from this toy example skills distribution will highly influence economy and vice versa: in a city with too many hunters newcomers would be more likely to learn cooking skills. Trade is happening at [markets](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade) and [market](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade) owners take a bit of **money**[?] in form of **taxes**[?]: it leads to huge profits and these characters are **[interested]**[?] in more global things like improving [infrastructure](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#31-cells), **inviting**[?] foreign traders and colonists while spending their money on it. All this leads to a [development](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#31-cells) of a colony (in ideal world). 
+# Systems:   
+## Trade, economy:    
+[Trade and exchange](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade) are ones of pillars of most societies. Society in my game consists from [characters](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#1characters): colonists that came to the island with a goal to become richer, powerful and doing their own stuff in attempts to reach their goals. Like for any other society it would be logical for them to engage in trading with each other. Via trading they accumulate wealth, that they are spending on their **needs**. For example: a hunter hunts on rats, brings meat back to colony, sell it on [market](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade), get **money**[?] and spend them on buying processed food in a tavern since it's more efficient to do than preparing meat himself: he lacks needed [experience, theory and other skills]() to prepare something comparable. As seen from this toy example skills distribution will highly influence economy and vice versa: in a city with too many hunters newcomers would be more likely to learn cooking skills. Trade is happening at [markets](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade) and [market](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade) owners take a bit of **money**[?] in form of **taxes**[?]: it leads to huge profits and these characters are **[interested]**[?] in more global things like improving [infrastructure](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#31-cells), **inviting**[?] foreign traders and colonists while spending their money on it. All this leads to a [development](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#31-cells) of a colony (in ideal world). 
+
+## Skills system:
+[Characters](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#1characters) would have very diverse options to develop themselves. Skills vary from grounded economic-related: cooking, tailoring to very "fantasy" like [magic](?) ones. Skills have two sides: practice that improves with your mileage and theoretical that you learn from [teachers](?). Also there are "non-scalar" skills, called as perks: they are giving some fancy options like increasing your magic [damage](?) when your [rage](?) is high. Here i will try to make a list of skills that will give a general idea of what will be here and what kind of synergy you could use:   
+Most of skills are just increase of success chance to do a thing and making it less [stressful](?) 
+
+### Production:
+* cloth production - unites tailoring and leather making
+* enhancement - improving equipment with [magic stuff](?)
+
+#### perks:
+* rough enhancement - you get 100% increase of enhancement power and +20% chance to break item during it.
+* enraged power - (((rage)[?].value - 50) * 2)% increase of enhancement power 
+
+### Collecting raw materials:
+Input points of goods into economy.
+* skinning
+* extraction of [magic stuff](?)
+* disenchantment
+
+### Melee skills:
+* polearms
+* one-handed
+
+#### perks:
+* charge - unlock [ability](?) to charge at enemy, that adds 20 rage and deal a bit of damage to the enemy
+* can i use it as a magic staff? - polearms with "power battery" enhancement increase your magic damage
+
+### Magic skills
+* magic mastery
+
+### Battle skills:
+* rage control
+* blocking
+* evasion
+
+#### perks: 
+* i am a bit angry - [rage](?).target increases by 20
+
+As you can see, unleashing your [rage](?) and getting corresponding perks could lead to quite powerful results: you can [craft](?) much more powerful [items](?) at some price: you need to be [enraged](?) to make the best out of this and some perks could make it easier to maintain this status. Making a lot of powerful perks like this could lead to interesting builds (but of course someone will find the optimal one and everyone will use it)
+
+
+## GAME ENTITIES:
+
 
 
 ## 1)CHARACTERS
