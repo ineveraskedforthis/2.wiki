@@ -30,7 +30,7 @@
 * (+) isolate entity management from World supersclass
 * (+) battle rework
 * (-) gradual introducing of mechanics
-* (+) add more granularity to map, fog of war, costs to travelling 
+* (+) add more granularity to map, fog of war, costs to traveling 
 * (+) add base for local factions system 
 * (+) major interface rewrite
 * (-) basic questing system
@@ -38,6 +38,7 @@
 ## stage 0.4 Character development update
 * (-) rework stress mechanic to more interesting one
 * (-) character creation
+* (-) rewrite character class and optimize networking of it in process
 
 ## stage 0.something
 * (-)enterprises
