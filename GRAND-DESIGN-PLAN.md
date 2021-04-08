@@ -18,7 +18,7 @@ WHAT DO I WANT:
 characters would be the base of a game     
 
 ### stats:
-**phys/magic powers**: direct increase of a damage, base ability to use some stuff: weak char will be very slow and clunky with a giant hammer  
+**phys/magic powers**: direct increase of a damage, base ability to use some stuff: weak char will be very slow and inaccurate with a giant hammer  
 **hp**: abstracted way to show character's health  
 **rage stress blood**: three main battle characteristics, influence accuracy and have possible synergy with skills    
 **hp, rage, stress rage targets** values toward which they will converge (influenced by perks, traits)
