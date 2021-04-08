@@ -64,7 +64,8 @@ have markets?
 access to water: probability to get water  
 prey availability: probability to get meat  
 local development: how developed the area is  
-```00 - 10 - wild  
+```
+00 - 10 - wild  
 ability to hunt  
 10 - 20 - rural 1  
 ability to hunt  
