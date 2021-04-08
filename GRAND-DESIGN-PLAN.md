@@ -65,24 +65,19 @@ access to water: probability to get water
 prey availability: probability to get meat  
 local development: how developed the area is  
 ```
-00 - 10 - wild  
-ability to hunt  
-10 - 20 - rural 1  
-ability to hunt  
-ability to buy food from local landlord  
-can rest here  
-20 - 30 - rural 2  
-ability to buy food from local landlord  
-can rest here  
-30 - 40 - rural 3  
-ability to buy food from local landlord  
-can rest here  
-40 - 50 - urban 1  
-can rest here  
-50 - 60 - urban 2  
-can rest here  
-60 - 70 - urban 3  
-can rest here  
+RURAL(0, 1, 2, 3) ALLOWS WORK FOR FOOD, ALLOWS THIEF
+URBAN(0, 1, 2, 3) ALLOWS TO REST, ALLOWS MARKET, ALLOWS HOUSING, ALLOWS ENTERPRISES, ALLOWS THIEF
+WILD (0, 1, 2, 3) ALLOWS HUNT
+RUINS(0, 1, 2, 3) ALLOWS MARAUDERING
+
+sum of all three is 3
+
+conversion:
+WILD  -> RURAL,
+RURAL -> WILD , URBAN
+URBAN -> RUINS,
+RUINS -> WILD , RURAL
+
 ```
 
 
