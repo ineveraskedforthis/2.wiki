@@ -24,11 +24,11 @@ Main (planned) features written in a very abstract way:
 
 WHAT DO I WANT:      
 
-FEEDBACK LOOPS
-I want my game to have a lot of interconnecting systems: you touch one in one place and result is echoed through others. 
-[?] means that there will be a link to this game concept after writing it down 
-Systems:  
-Trade, economy:  
+FEEDBACK LOOPS  
+I want my game to have a lot of interconnecting systems: you touch one in one place and result is echoed through others.  
+[?] means that there will be a link to this game concept after writing it down  
+Systems:   
+Trade, economy:    
 **Trade and exchange**[?] are ones of pillars of most societies. Society in my game consists from **characters**[?]: colonists that came to the island with a goal to become richer, powerful and doing their own stuff in attempts to reach their goals. Like for any other society it would be logical for them to engage in trading with each other. Via trading they accumulate wealth, that they are spending on their **needs**. For example: a hunter hunts on rats, brings meat back to colony, sell it on **market**[?], get **money**[?] and spend them on buying processed food in a tavern since it's more efficient to do than preparing meat himself: he lacks needed **experience**[?], **theory**[?] and **skills**[?](perks) to prepare something comparable. As seen from this toy example skills distribution will highly influence economy and vice versa: in a city with too many hunters newcomers would be more likely to learn cooking skills. Trade is happening at **markets**[?] and **market**[?] owners take a bit of **money**[?] in form of **taxes**[?]: it leads to huge profits and these characters are **interested**[?] in more global things like improving **infrastructure**[?], **inviting**[?] foreign traders and colonists while spending their money on it. All this leads to a **development** of a colony (in ideal world). 
 
 
