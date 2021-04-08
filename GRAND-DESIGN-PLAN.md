@@ -21,7 +21,7 @@ characters would be the base of a game
 **phys/magic powers**: direct increase of a damage, base ability to use some stuff: weak char will be very slow and inaccurate with a giant hammer  
 **hp**: abstracted way to show character's health  
 **rage stress blood**: three main battle characteristics, influence accuracy and have possible synergy with skills    
-**hp, rage, stress rage targets** values toward which they will converge (influenced by perks, traits)
+**hp, rage, stress rage targets** values toward which they will converge (influenced by perks, traits)  
 **AI**: if it's an npc, then it will have non-dummy AI object connected to it, that will decide what the character should do. This is how npcs behaviour on world map would be represented. Could be actually used for automation of some actions that player could want to automate  
 **stash** - bulk items  
 **stash** - money  
