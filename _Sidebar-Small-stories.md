@@ -1,6 +1,6 @@
 Home
 * [Home page](https://github.com/ineveraskedforthis/2/wiki)
-
+* [GRAND DESIGN](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN)
 
 About code
 * [Networking](https://github.com/ineveraskedforthis/2/wiki/networking)
