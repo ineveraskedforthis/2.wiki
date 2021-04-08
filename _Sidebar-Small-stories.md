@@ -8,8 +8,7 @@ About code
 * [Classes' documentation](https://github.com/ineveraskedforthis/2/wiki/documentation)
 
 Abstract concepts
-* [Main agents in the game](https://github.com/ineveraskedforthis/2/wiki/Main-actors)
-* [Characters](https://github.com/ineveraskedforthis/2/wiki/character-system)
+* To be rewritten
 
 Stories (russian)
 * [World building](https://github.com/ineveraskedforthis/2/wiki/world_building-(russian))
