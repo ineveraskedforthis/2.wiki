@@ -27,10 +27,10 @@ characters would be the base of a game
 **stash** - money  
 **equip** - equipped items  
 
-**reputation**
-**skills theory**
-**skills practice**
-**perks**
+**reputation**  
+**skills theory**  
+**skills practice**  
+**perks**  
 
 
 **quests** quests given by this character
