@@ -122,11 +122,14 @@ Influence of various factions performs various continuous changes to cells.
 
 
 
-## 4)trade  
+## 4) trade  
 trade is performed on  
-goods market: bulk (food, magic reagents) trade  
-items market: unique items (weapon, armour) auction-like trade  
-character to character exchange: everything  
+### 4.1) goods market
+bulk (food, magic reagents) trade  
+### 4.2) items market
+unique items (weapon, armour) auction-like trade  
+### 4.3) character to character exchange:
+everything  
 
 
 ## 5)Battle
