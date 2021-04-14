@@ -73,12 +73,8 @@ Input points of goods into economy.
 As you can see, unleashing your [rage](?) and getting corresponding perks could lead to quite powerful results: you can [craft](?) much more powerful [items](?) at some price: you need to be [enraged](?) to make the best out of this and some perks could make it easier to maintain this status. Making a lot of powerful perks like this could lead to interesting builds (but of course someone will find the optimal one and everyone will use it)
 
 
-## GAME ENTITIES:
-
-
-
-## 1)CHARACTERS
-characters would be the base of a game     
+## 1)CHARACTERS  
+Characters would be the base of a game. They [trade](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#trade-economy) with each other, compensating or gaining advantage of their [skills](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#skills-system). They [fight][battle system link?] and help to grow influence of their [factions](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#2factions). They interact with [cells](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#31-cells) to get raw resources and [engage in crafting][crafting description link] to process them.
 
 ### stats:
 **phys/magic powers**: direct increase of a damage, base ability to use some stuff: weak char will be very slow and inaccurate with a giant hammer  
