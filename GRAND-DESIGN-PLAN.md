@@ -1,14 +1,14 @@
 1. [Introduction]
-2. [What do i want]
-3. [Systems]  
-3.1. [Trade, economy]  
-3.2. [Skills system]  
-3.3. [Characters]  
-3.4. [Factions]  
-3.5. [Map]  
-3.6. [Trade]  
-3.7. [Battles]  
-3.8. [Quests]  
+2. [What do i want](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#what-do-i-want)
+3. [Systems](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#systems)  
+3.1. [Trade, economy](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#trade-economy)  
+3.2. [Skills system](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#skills-system)  
+3.3. [Characters](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#characters)  
+3.4. [Factions](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#factions)  
+3.5. [Map](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#map)  
+3.6. [Trade](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#trade)  
+3.7. [Battles](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#battle)  
+3.8. [Quests](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#quests)  
 
 
 ***
@@ -58,7 +58,7 @@ I want my game to have a lot of interconnecting systems: you touch one in one pl
 
 # Systems:   
 ## Trade, economy:    
-[Trade and exchange](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade) are ones of pillars of most societies. Society in my game consists from [characters](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#1characters): colonists that came to the island with a goal to become richer, powerful and doing their own stuff in attempts to reach their goals. Like for any other society it would be logical for them to engage in trading with each other. Via trading they accumulate wealth, that they are spending on their **needs**. For example: a hunter hunts on rats, brings meat back to colony, sell it on [market](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade), get **money**[?] and spend them on buying processed food in a tavern since it's more efficient to do than preparing meat himself: he lacks needed [experience, theory and other skills]() to prepare something comparable. As seen from this toy example skills distribution will highly influence economy and vice versa: in a city with too many hunters newcomers would be more likely to learn cooking skills. Trade is happening at [markets](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade) and [market](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade) owners take a bit of **money**[?] in form of **taxes**[?]: it leads to huge profits and these characters are **[interested]**[?] in more global things like improving [infrastructure](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#31-cells), **inviting**[?] foreign traders and colonists while spending their money on it. All this leads to a [development](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#31-cells) of a colony (in ideal world). 
+[Trade and exchange](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#trade) are ones of pillars of most societies. Society in my game consists from [characters](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#characters): colonists that came to the island with a goal to become richer, powerful and doing their own stuff in attempts to reach their goals. Like for any other society it would be logical for them to engage in trading with each other. Via trading they accumulate wealth, that they are spending on their **needs**. For example: a hunter hunts on rats, brings meat back to colony, sell it on [market](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#goods-market), get **money**[?] and spend them on buying processed food in a tavern since it's more efficient to do than preparing meat himself: he lacks needed [experience, theory and other skills]() to prepare something comparable. As seen from this toy example skills distribution will highly influence economy and vice versa: in a city with too many hunters newcomers would be more likely to learn cooking skills. Trade is happening at [markets](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#trade) and [market](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#trade) owners take a bit of **money**[?] in form of **taxes**[?]: it leads to huge profits and these characters are **[interested]**[?] in more global things like improving [infrastructure](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#cells), **inviting**[?] foreign traders and colonists while spending their money on it. All this leads to a [development](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#cells) of a colony (in ideal world). 
 
 
 
@@ -118,8 +118,8 @@ As you can see, unleashing your [rage](?) and getting corresponding perks could 
 
 
 
-## 1)CHARACTERS  
-Characters would be the base of a game. They [trade](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#trade-economy) with each other, compensating or gaining advantage of their [skills](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#skills-system). They [fight][battle system link?] and help to grow influence of their [factions](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#2factions). They interact with [cells](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#31-cells) to get raw resources and [engage in crafting][crafting description link] to process them.
+## CHARACTERS  
+Characters would be the base of a game. They [trade](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#trade-economy) with each other, compensating or gaining advantage of their [skills](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#skills-system). They [fight][battle system link?] and help to grow influence of their [factions](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#factions). They interact with [cells](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#cells) to get raw resources and [engage in crafting][crafting description link] to process them.
 
 ### stats:
 **phys/magic powers**: direct increase of a damage, base ability to use some stuff: weak char will be very slow and inaccurate with a giant hammer  
@@ -165,7 +165,7 @@ move
 
 
 
-## 2)Factions  
+## Factions  
 factions are unions of agents  
 they can have influence in areas  
 characters have reputations with factions  
@@ -180,8 +180,8 @@ faction of steppe rats - attack colony, harm infrastructure
 ***
 
 
-## 3) Map  
-### 3.1) Cells  
+## Map  
+### Cells  
 Cells are the smallest part of a map; they represent position of stuff on a map.  
 Cells have following properties:  
 have markets?  
@@ -207,7 +207,7 @@ RUINS -> WILD , RURAL
 
 
 
-### 3.2) Areas  
+### Areas  
 Areas are collections of cells.  
 Area store local influence of factions.  
 Influence of factions decide which enemies and how much you could meet here.  
@@ -219,11 +219,11 @@ Influence of various factions performs various continuous changes to cells.
 
 
 
-## 4) trade  
+## trade  
 trade (exchange of ingame items) is performed on 
 
  
-### 4.1) goods market
+### goods market
 Bulk (food, magic reagents) trade.  
 You can sell and buy items in bulk here or place orders on it. It works like: There are two position on market:  
 3 meat units from hunter for 9 gold  
@@ -234,12 +234,12 @@ Usually you would buy 3 meat units for 27 gold and that's all. But there would b
 Notice that there could be a fee taken by a local market owner per unit traded.
 
 
-### 4.2) items market
+### items market
 Unique items (weapon, armour) auction-like trade.  
 How it's working: you have some item that you have no use of. You go to cell with market and create a position on local item market tab of trade window where you place your item and set asking price. After that anyone with access to market can place their bids on it. After some time, highest bidder will receive an item. Also this someone could use "buy out" option if you would specify buy out price.
 
 
-### 4.3) character to character exchange:
+### character to character exchange:
 Everything. Will be not used by non player characters. I think.  
 If you had found some other player character in local cell, then you could offer him a trade: a window with two tables pops up and you move some of your items to this table and a button that locks your ability to place items. After both parties pressing their buttons the trade finishes.
 
@@ -249,7 +249,7 @@ If you had found some other player character in local cell, then you could offer
 
 
 
-## 5)Battle
+## Battle
 Characters could fight each other in top view turn-based battles.  In essence characters could move, attack each other with simple attacks, use skill targeted on a point of ground or toward enemy or flee from it. I want character's skills and items to influence following things:  
 * How often they make their moves: some kind of "initiative" from other games.
 * How many actions they can do per turn: how far they can move or how many attacks they can make per turn. Some kind of "speed"
