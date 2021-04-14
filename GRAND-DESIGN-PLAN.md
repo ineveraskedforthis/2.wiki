@@ -13,6 +13,7 @@
 3.10. [Damage](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#damage)  
 3.11. [Exploration](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#exploration)  
 3.12. [AI](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#ai)
+3.13. [Status](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#status)
 
 ***
 
@@ -74,7 +75,7 @@ I want my game to have a lot of interconnecting systems: you touch one in one pl
 
 
 ## Skills system:
-[Characters](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#1characters) would have very diverse options to develop themselves. Skills vary from grounded economic-related: cooking, tailoring to very "fantasy" like [magic](?)[?] ones. Skills have two sides: practice that improves with your mileage and theoretical that you learn from [teachers](?)[?]. Also there are "non-scalar" skills, called as perks: they are giving some fancy options like increasing your magic [damage](?)[?] when your [rage](?)[?] is high. Battle skills are a bit detached from simulation if you compare them with economical ones: but being strong unlock other ways to interact with world systems, like [guarding]()[?] city or caravans or raiding various [factions]()[?]  
+[Characters](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#1characters) would have very diverse options to develop themselves. Skills vary from grounded economic-related: cooking, tailoring to very "fantasy" like magic ones. Skills have two sides: practice that improves with your mileage and theoretical that you learn from [teachers](?)[?]. Also there are "non-scalar" skills, called as perks: they are giving some fancy options like increasing your magic [damage](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#damage) when your [rage](?)[?] is high. Battle skills are a bit detached from simulation if you compare them with economical ones: but being strong unlock other ways to interact with world systems, like [guarding]()[?] city or caravans or raiding various [factions](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#factions)  
 
 Here i will try to make a list of skills that will give a general idea of what will be here and what kind of synergy you could use:   
 Most of skills are just increase of success chance to do a thing and making it less [stressful](?) 
@@ -129,10 +130,10 @@ Characters would be the base of a game. They [trade](https://github.com/ineveras
 **hp**: abstracted way to show character's health  
 **rage stress blood**: three main battle characteristics, influence accuracy and have possible synergy with skills    
 **hp, rage, stress rage targets** values toward which they will converge (influenced by perks, traits)  
-**AI**: if it's an npc, then it will have non-dummy AI object connected to it, that will decide what the character should do. This is how npcs behaviour on world map would be represented. Could be actually used for automation of some actions that player could want to automate  
-**stash** - bulk items  
-**stash** - money  
-**equip** - equipped items  
+**AI**: [link]  
+**stash** - [link] 
+**stash** - [link]  
+**equip** - [link]  
 
 **reputation**  
 **skills theory**  
@@ -308,12 +309,29 @@ Example would be a damage object with [10 fire damage, 10% evasion chance, 10% d
 
 
 ## Exploration
-Exploration would be very basic: every character stores his "explored areas" and add another to list when visiting it first time;
+Exploration would be very basic: every character stores his "explored areas" and add another to list when visiting it first time. Exploration could be connected to the sense of progress as you learn about new locations 
 
 
 ***
 
 
 ## AI
+if it's an npc, then it will have non-dummy AI object connected to it, that will decide what the character should do. This is how npcs behavior on world map would be represented. How it would look like:  
+Character assigned one of several AI archetypes that follow a set of very simple rules. For example, let's look at Hunter archetype:  
+1) Have meat? Return to market, sell it.  
+2) In city and have money? Buy food, get sleep.  
+3) There are many rats in city? Go hunt and sell.  
+4) Otherwise: Go hunt outside.  
+
+This AI is very straightforward and simple. But i expect that if you put a lot of agents with simple AIs, mix them up with players, add some agents with more complex logic, the result would be quite interesting.
 
 
+***
+
+
+## Status
+### Rage
+
+### Blood
+
+### Stress
