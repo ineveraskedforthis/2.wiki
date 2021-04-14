@@ -9,7 +9,7 @@
 3.6. [Trade](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#trade)  
 3.7. [Battles](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#battle)  
 3.8. [Quests](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#quests)  
-
+3.9. [Inventory](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#inventory)
 
 ***
 
@@ -166,12 +166,13 @@ move
 
 
 ## Factions  
-factions are unions of agents  
-they can have influence in areas  
-characters have reputations with factions  
-they have leaders that can give out quests with reputation reward  
+Factions are unions of agents  
+They can have influence in areas  
+Characters have reputations with factions  
+They have leaders that can give out quests with reputation reward  
+I don't really plan to work on them in this iteration, just to introduce  so I would force myself to stop there and to not write down my ideas here for them yet.
 
-example:   
+Examples:   
 faction of colonists - produce food, hunt in steppes  
 faction of mages - enchant weapons, buy food, sell magic stuff  
 faction of steppe rats - attack colony, harm infrastructure  
@@ -274,3 +275,19 @@ I am not sure what I should do if someone eradicates all rats and want to turn h
 
 Another challenge would be balancing npc ai so they would not be too passive (npc would become too irrelevant and world would be quite boring) or too active (a game will progress too fast even without any player logging in. But it's not that bad, even sounds cool as a tool to show that the world is not revolving around players and is quite alive). But this is a topic for an another discussion.
 
+
+***
+
+## Inventory
+
+### Money
+They would be quite simple: every agent will have some "current savings" and could transfer them to others. Savings can't go below zero. Usually i will try to ensure that all exchanges will happen when both agents are in same cell, but could not manage to do it in every case, so expect some teleportation. Unlimited storage.  
+
+### Stash
+Stash represent stash of bulk items that agent or character has, like food, meat, tools, etc. Can transfer to other stashes. Items stored as their amount, amount can't go below zero. Some teleportation could happen. Storage is unlimited.  
+
+### Equipment, backpack.
+Some items could not be represented in bulk. Like [daemonic double fire enchanted mace of madness]. For them you will have a special storage: backpack. They usually could be equipped on you.  
+
+### Magic items.
+Items that you store per item, not in your stash can have special modifiers: known as affixes in other games. Items can modify damage or your stats but never your innate skills. So they could give you [+10% chance to prepare food successfully] but not [+10 cooking skill]. Most of affixes are battle related though: something like: [+10 rage per turn, +10 rage per hit, +80 stress per turn, +100 fire damage].
