@@ -1,5 +1,5 @@
-1. [Introduction]
-2. [What do i want](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#what-do-i-want)
+1. [Introduction]  
+2. [What do i want](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#what-do-i-want)  
 3. [Systems](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#systems)  
 3.1. [Trade, economy](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#trade-economy)  
 3.2. [Skills system](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#skills-system)  
@@ -9,7 +9,10 @@
 3.6. [Trade](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#trade)  
 3.7. [Battles](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#battle)  
 3.8. [Quests](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#quests)  
-3.9. [Inventory](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#inventory)
+3.9. [Inventory](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#inventory)  
+3.10. [Damage](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#damage)  
+3.11. [Exploration](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#exploration)  
+3.12. [AI](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#ai)
 
 ***
 
@@ -291,3 +294,26 @@ Some items could not be represented in bulk. Like [daemonic double fire enchante
 
 ### Magic items.
 Items that you store per item, not in your stash can have special modifiers: known as affixes in other games. Items can modify damage or your stats but never your innate skills. So they could give you [+10% chance to prepare food successfully] but not [+10 cooking skill]. Most of affixes are battle related though: something like: [+10 rage per turn, +10 rage per hit, +80 stress per turn, +100 fire damage]. As you can see, these modifiers are quite unpleasant, powerful modifiers by design would be dangerous both for users and his enemies until he get perks that could negate them.
+
+
+***
+
+
+## Damage
+Damage exist as complex object: It's created at first from weapon stats and then modified by character skills:
+Example would be a damage object with [10 fire damage, 10% evasion chance, 10% double damage chance]. Final implementation of damage dealing is to be decided but current plans are: check for evasion, check for block, check for crit, deal damage.
+
+
+***
+
+
+## Exploration
+Exploration would be very basic: every character stores his "explored areas" and add another to list when visiting it first time;
+
+
+***
+
+
+## AI
+
+
