@@ -22,6 +22,8 @@ Main (planned) features written in a very abstract way:
 
 9. Multiplayer: set up a server locally or online and play with others. Not guaranteed to work with big amount of players.  
 
+***
+
 WHAT DO I WANT:      
 
 # FEEDBACK LOOPS  
@@ -114,6 +116,12 @@ flee
 attack  
 move  
 
+
+
+***
+
+
+
 ## 2)Factions  
 factions are unions of agents  
 they can have influence in areas  
@@ -124,6 +132,9 @@ example:
 faction of colonists - produce food, hunt in steppes  
 faction of mages - enchant weapons, buy food, sell magic stuff  
 faction of steppe rats - attack colony, harm infrastructure  
+
+
+***
 
 
 ## 3) Map  
@@ -161,16 +172,35 @@ Influence of various factions performs various continuous changes to cells.
 
 
 
+***
+
 
 
 ## 4) trade  
-trade is performed on  
+trade (exchange of ingame items) is performed on 
+
+ 
 ### 4.1) goods market
-bulk (food, magic reagents) trade  
+Bulk (food, magic reagents) trade.  
+You can sell and buy items in bulk here or place orders on it. It works like: There are two position on market:  
+3 meat units from hunter for 9 gold  
+12 meat units from butcher for 10 gold  
+You want to process 10 units of meet into some amount of food units. So you place order to buy 10 meat: system automatically try to calculate how much money you would need to spend optimally: it would be 3 * 9 + 7 * 10 = 97 gold. After submitting trade order your savings will be reduced. If you would have not enough money to buy, you would buy only the amount you can afford.  
+What would happen if there would be no butcher agent:  
+Usually you would buy 3 meat units for 27 gold and that's all. But there would be an Advanced Trading tab with additional options that will allow to also create order "I want to buy also 7 meat for *some amount*" where *some amount* is specified by you.  
+Notice that there could be a fee taken by a local market owner per unit traded.
+
+
 ### 4.2) items market
-unique items (weapon, armour) auction-like trade  
+Unique items (weapon, armour) auction-like trade.  
+How it's working: you have some item that you have no use of. You go to cell with market and create a position on local item market tab of trade window where you place your item and set asking price. After that anyone with access to market can place their bids on it. After some time, highest bidder will receive an item. Also this someone could use "buy out" option if you would specify buy out price.
+
+
 ### 4.3) character to character exchange:
-everything  
+Everything. Will be not used by non player characters. I think.  
+If you had found some other player character in local cell, then you could offer him a trade: a window with two tables pops up and you move some of your items to this table and a button that locks your ability to place items. After both parties pressing their buttons the trade finishes.
+
+
 
 
 ## 5)Battle
