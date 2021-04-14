@@ -24,14 +24,30 @@ Main (planned) features written in a very abstract way:
 
 ***
 
-WHAT DO I WANT:      
+# WHAT DO I WANT:      
 
-# FEEDBACK LOOPS  
 I want my game to have a lot of interconnecting systems: you touch one in one place and result is echoed through others.  
 [?] means that there will be a link to this game concept after writing it down  
+
+
+
+***
+
+
+
 # Systems:   
 ## Trade, economy:    
 [Trade and exchange](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade) are ones of pillars of most societies. Society in my game consists from [characters](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#1characters): colonists that came to the island with a goal to become richer, powerful and doing their own stuff in attempts to reach their goals. Like for any other society it would be logical for them to engage in trading with each other. Via trading they accumulate wealth, that they are spending on their **needs**. For example: a hunter hunts on rats, brings meat back to colony, sell it on [market](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade), get **money**[?] and spend them on buying processed food in a tavern since it's more efficient to do than preparing meat himself: he lacks needed [experience, theory and other skills]() to prepare something comparable. As seen from this toy example skills distribution will highly influence economy and vice versa: in a city with too many hunters newcomers would be more likely to learn cooking skills. Trade is happening at [markets](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade) and [market](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#4-trade) owners take a bit of **money**[?] in form of **taxes**[?]: it leads to huge profits and these characters are **[interested]**[?] in more global things like improving [infrastructure](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#31-cells), **inviting**[?] foreign traders and colonists while spending their money on it. All this leads to a [development](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#31-cells) of a colony (in ideal world). 
+
+
+
+
+
+***
+
+
+
+
 
 ## Skills system:
 [Characters](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#1characters) would have very diverse options to develop themselves. Skills vary from grounded economic-related: cooking, tailoring to very "fantasy" like [magic](?)[?] ones. Skills have two sides: practice that improves with your mileage and theoretical that you learn from [teachers](?)[?]. Also there are "non-scalar" skills, called as perks: they are giving some fancy options like increasing your magic [damage](?)[?] when your [rage](?)[?] is high. Battle skills are a bit detached from simulation if you compare them with economical ones: but being strong unlock other ways to interact with world systems, like [guarding]()[?] city or caravans or raiding various [factions]()[?]  
@@ -73,6 +89,12 @@ Input points of goods into economy.
 * i am a bit angry - [rage](?)[?].target increases by 20
 
 As you can see, unleashing your [rage](?) and getting corresponding perks could lead to quite powerful results: you can [craft](?) much more powerful [items](?) at some price: you need to be [enraged](?) to make the best out of this and some perks could make it easier to maintain this status. Making a lot of powerful perks like this could lead to interesting builds (but of course someone will find the optimal one and everyone will use it)
+
+
+
+***
+
+
 
 
 ## 1)CHARACTERS  
@@ -202,5 +224,14 @@ If you had found some other player character in local cell, then you could offer
 
 
 
+***
+
+
 
 ## 5)Battle
+Characters could fight each other in top view turn-based battles.  In essence characters could move, attack each other with simple attacks, use skill targeted on a point of ground or toward enemy or flee from it. I want character's skills and items to influence following things:  
+* How often they make their moves: some kind of "initiative" from other games.
+* How many actions they can do per turn: how far they can move or how many attacks they can make per turn. Some kind of "speed"
+* Accuracy: some attacks can miss due to lack of skill or some character trait.
+* Blocking: character could block enemies' attacks while sacrificing some amount of "speed"
+* What they can actually do: mage would *usually* not charge effectively toward enemy and warrior will not be casting spells he does not know.
