@@ -235,3 +235,20 @@ Characters could fight each other in top view turn-based battles.  In essence ch
 * Accuracy: some attacks can miss due to lack of skill or some character trait.
 * Blocking: character could block enemies' attacks while sacrificing some amount of "speed"
 * What they can actually do: mage would *usually* not charge effectively toward enemy and warrior will not be casting spells he does not know.
+
+
+
+
+***
+
+## Quests
+Important characters like faction leaders can issue quests to other characters.  
+Quest is essentially an automated exchange: you give quest giver 10 rat hides and get some money and reputation in exchange.  
+Goal of making quests are:
+* earning money while not having access to market
+* earning reputation to get access to markets controlled by a faction
+* goal of quest is usually something connected to current problems of local faction: for example, colonists are having problems with rat attacks at start of a game and their leaders give out rat hides quests expecting other characters to exterminate rats to get money and lessening a problem for a faction.  
+ 
+I am not sure what I should do if someone eradicates all rats and want to turn his hides in but faction leader does not care about hides anymore because problem is already eliminated. But it sounds quite hilarious so i guess i will leave it as is. Possible solution would be making some "permanent" quests that give only a bit of reputation for signature items of enemy factions and "current" quests that give okay reward but only for problems that exist now.  
+
+Another challenge would be balancing npc ai so they would not be too passive (npc would become too irrelevant and world would be quite boring) or too active (a game will progress too fast even without any player logging in. But it's not that bad, even sounds cool as a tool to show that the world is not revolving around players and is quite alive). But this is a topic for an another discussion.
