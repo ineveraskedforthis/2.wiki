@@ -1,3 +1,24 @@
+1. [Introduction]
+2. [What do i want]
+3. [Systems]
+3.1. [Trade, economy]
+3.2. [Skills system]
+3.3. [Characters]
+3.4. [Factions]
+3.5. [Map]
+3.6. [Trade]
+3.7. [Battles]
+3.8. [Quests]
+
+
+***
+
+***
+
+***
+
+
+
 **SUPER ABSTRACT**   
 
 (almost nothing is implemented)
@@ -252,3 +273,4 @@ Goal of making quests are:
 I am not sure what I should do if someone eradicates all rats and want to turn his hides in but faction leader does not care about hides anymore because problem is already eliminated. But it sounds quite hilarious so i guess i will leave it as is. Possible solution would be making some "permanent" quests that give only a bit of reputation for signature items of enemy factions and "current" quests that give okay reward but only for problems that exist now.  
 
 Another challenge would be balancing npc ai so they would not be too passive (npc would become too irrelevant and world would be quite boring) or too active (a game will progress too fast even without any player logging in. But it's not that bad, even sounds cool as a tool to show that the world is not revolving around players and is quite alive). But this is a topic for an another discussion.
+
