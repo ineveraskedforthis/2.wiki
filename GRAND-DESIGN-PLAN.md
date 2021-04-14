@@ -1,14 +1,14 @@
 1. [Introduction]
 2. [What do i want]
-3. [Systems]
-3.1. [Trade, economy]
-3.2. [Skills system]
-3.3. [Characters]
-3.4. [Factions]
-3.5. [Map]
-3.6. [Trade]
-3.7. [Battles]
-3.8. [Quests]
+3. [Systems]  
+3.1. [Trade, economy]  
+3.2. [Skills system]  
+3.3. [Characters]  
+3.4. [Factions]  
+3.5. [Map]  
+3.6. [Trade]  
+3.7. [Battles]  
+3.8. [Quests]  
 
 
 ***
