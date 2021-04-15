@@ -14,6 +14,7 @@
 3.11. [Exploration](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#exploration)  
 3.12. [AI](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#ai)  
 3.13. [Status](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#status)  
+3.14. [Crafting](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#crafting) 
 
 ***
 
@@ -354,3 +355,14 @@ Blood is some magic nonsense i made along the way. Island is a very strange plac
 
 ### Stress
 Stress is how mentally tired you are. You rise stress with doing hard (travelling, crafting, fighting) or unpleasant things. You lower it with doing things your character like. What exactly is unpleasant and what exactly pleases you is decided with your traits/perks. At 100 stress character is dying.
+
+
+***
+
+
+## Crafting
+Crafting is heavily tied to skills. At 0 skill you have no chances to make anything related to this skill. At 100 skill you can make it always.
+Crafting is very simple, there are no minigames, it's just a pressing of button to attempt converting one type of goods to other. Except magic items related crafting: you would need to also select related item. Examples:  
+meat ->> food  
+leather ->> clothes  
+Unsuccessful crafting rises your stress level much faster than successful one.
