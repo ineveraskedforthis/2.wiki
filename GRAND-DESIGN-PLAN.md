@@ -12,8 +12,8 @@
 3.9. [Inventory](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#inventory)  
 3.10. [Damage](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#damage)  
 3.11. [Exploration](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#exploration)  
-3.12. [AI](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#ai)
-3.13. [Status](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#status)
+3.12. [AI](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#ai)  
+3.13. [Status](https://github.com/ineveraskedforthis/2/wiki/GRAND-DESIGN-PLAN#status)  
 
 ***
 
@@ -173,11 +173,12 @@ move
 Factions are unions of agents  
 They can have influence in areas  
 Characters have reputations with factions  
-They have leaders that can give out quests with reputation reward  
+They have leaders that can give out quests with reputation reward.  
+Factions can convert cells.  
 I don't really plan to work on them in this iteration, just to introduce  so I would force myself to stop there and to not write down my ideas here for them yet.
 
 Examples:   
-faction of colonists - produce food, hunt in steppes  
+faction of colonists - produce food, hunt in steppes, convert wild -> rural -> urban
 faction of mages - enchant weapons, buy food, sell magic stuff  
 faction of steppe rats - attack colony, harm infrastructure  
 
@@ -192,6 +193,7 @@ Cells have following properties:
 have markets?  
 access to water: probability to get water  
 prey availability: probability to get meat  
+local forests: influences ability to get wood here  
 local development: how developed the area is  
 ```
 RURAL(0, 1, 2, 3) ALLOWS WORK FOR FOOD, ALLOWS THIEF
@@ -323,7 +325,21 @@ Character assigned one of several AI archetypes that follow a set of very simple
 3) There are many rats in city? Go hunt and sell.  
 4) Otherwise: Go hunt outside.  
 
-This AI is very straightforward and simple. But i expect that if you put a lot of agents with simple AIs, mix them up with players, add some agents with more complex logic, the result would be quite interesting.
+This AI is very straightforward and simple. But i expect that if you put a lot of agents with simple AIs, mix them up with players, add some agents with more complex logic, the result would be quite interesting.  
+
+
+
+Example of "more complex AI" would be AI of faction leaders:  
+1) Generic "satisfying your needs" step.   
+2) If have enough money (savings > warchest + upgrade price), improve one of faction territories.  
+3) If one of territories has high enemy faction influence: issue a quest for this faction signature item.    
+
+
+
+Of course AI should decide how to price items it wants to sell. My plan is tracking "local price beliefs" for each market: how big is an average price of some item type during last N trades. It will give some sane base number X for agent to decide his trade goods price. Then the decision making process is something like:  
+1) If there are a lot of same items sold currently: sell for X - 1   
+2) If no one is selling this item: sell it for X + 1   
+I can see some balancing problems with this type of price deciding but i need all other system in place to start balancing it.
 
 
 ***
@@ -331,7 +347,10 @@ This AI is very straightforward and simple. But i expect that if you put a lot o
 
 ## Status
 ### Rage
+Rage is how angered you are. It rises in a battle or because of some items/skills. You can get rid from it with simple waiting. Usually, it's just lower accuracy: you lose 0.005 chance to hit per rage point, so full rage bar (100) will half your accuracy. 
 
 ### Blood
+Blood is some magic nonsense i made along the way. Island is a very strange place and creatures blood is extremely sticky when you are covered by it. Basically, it's the same as rage: lowers accuracy and speed but connected with more magic related skills and perks. Another difference is that you need some source of water to clean up, waiting will not help.
 
 ### Stress
+Stress is how mentally tired you are. You rise stress with doing hard (travelling, crafting, fighting) or unpleasant things. You lower it with doing things your character like. What exactly is unpleasant and what exactly pleases you is decided with your traits/perks. At 100 stress character is dying.
